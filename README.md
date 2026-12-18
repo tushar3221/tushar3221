@@ -2,7 +2,7 @@
 
 <img src="./moon-banner.png" width="100%">
 
-# 🌙 Moon Gupta
+# 🌙 Tushar Gupta
 
 <img src="https://komarev.com/ghpvc/?username=moongupta&style=for-the-badge&color=38BDF8">
 
@@ -30,7 +30,7 @@ Building futuristic digital experiences using:
 # 👋 About Me
 
 
-Hi, I'm **Moon Gupta**.
+Hi, I'm **Tushar Gupta**.
 
 
 I am a Full Stack Developer passionate about building modern products, beautiful interfaces, and meaningful technology.
