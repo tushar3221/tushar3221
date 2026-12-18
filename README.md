@@ -1,315 +1,183 @@
-<div align="center">
 
-<img src="./moon-banner.png" width="100%">
+# Tushar Gupta
 
-# 🌙 Tushar Gupta
+### Full Stack Developer | Product Development | Software Engineering
 
-<img src="https://komarev.com/ghpvc/?username=moongupta&style=for-the-badge&color=38BDF8">
+New Delhi, India
 
-<img src="https://img.shields.io/github/followers/moongupta?style=for-the-badge">
-
-<img src="https://img.shields.io/github/stars/moongupta?style=for-the-badge">
-
-
-## Full Stack Developer • Product Builder • Creative Technologist
-
-
-Building futuristic digital experiences using:
-
-**Next.js • React • TypeScript • Node.js • AI**
-
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Products+Not+Just+Projects;Creating+Technology+With+Purpose;Always+Learning+Always+Building;Turning+Ideas+Into+Reality">
-
-
-</div>
-
+Building reliable, intuitive and meaningful digital products through software engineering and creative thinking.
 
 ---
 
-# 👋 About Me
+## About Me
 
+I am a full-stack developer with a background in Computer Applications and hands-on experience in frontend development, backend engineering, database architecture and application security.
 
-Hi, I'm **Tushar Gupta**.
+My approach to development combines technical understanding, thoughtful design and practical problem-solving.
 
-
-I am a Full Stack Developer passionate about building modern products, beautiful interfaces, and meaningful technology.
-
-
-I love transforming ideas into real-world applications using:
-
-
-- 🚀 Frontend Engineering
-- ⚡ Backend Architecture
-- 🎨 Product Design
-- 🤖 Artificial Intelligence
-- ☁️ Cloud Technologies
-
-
-My philosophy:
-
-
-> "Build things that create impact."
-
+I am currently seeking opportunities in software development where I can contribute, learn and grow as an engineer.
 
 ---
 
-# 🚀 Currently Building
+## Technical Skills
 
+### Languages
 
-## 🌙 MoonWave
+![Languages](https://skillicons.dev/icons?i=html,css,js,ts,py)
 
+HTML5 · CSS3 · JavaScript · TypeScript · Python
 
-A futuristic music streaming experience inspired by the next generation of digital entertainment.
+### Frontend Development
 
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind)
 
-Built with:
+React.js · Next.js · Tailwind CSS · Framer Motion
 
+### Backend & Database
 
-- ⚡ Next.js
-- 🔷 TypeScript
-- 🎨 Tailwind CSS
-- 🎵 Audio Engine Architecture
-- ✨ Motion Design
+![Backend](https://skillicons.dev/icons?i=nodejs,mongodb)
 
+Node.js · REST APIs · MongoDB · Database Indexing
 
-Features:
+### Development Tools
 
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,npm,vercel,postman)
 
-✓ Modern music player  
-✓ Smooth animations  
-✓ Responsive interface  
-✓ Future-focused UI  
+Git · GitHub · VS Code · npm · Vercel · Postman
 
+### Additional Competencies
 
----
-
-
-## 🖥️ DEV-ORA
-
-
-A futuristic developer community platform where developers can share ideas, projects and knowledge.
-
-
-Built with:
-
-
-- HTML
-- CSS
-- JavaScript
-- Tailwind CSS
-
-
-Features:
-
-
-✓ Developer posts  
-✓ Community interaction  
-✓ Modern UI  
-✓ Learning ecosystem  
-
+- Authentication and authorization
+- JWT and password hashing
+- Database-backed session management
+- API rate limiting
+- Application architecture
+- Web Audio API
+- Responsive interface development
+- Technical documentation
 
 ---
 
+## Featured Projects
 
-## 🤖 Friday AI
+### 01. MoonWave — Beyond Sound
 
+A full-stack music platform combining software engineering, digital audio technology and immersive user experiences.
 
-A personal AI assistant concept focused on:
+**Technology Stack**
 
+Next.js · React · TypeScript · Node.js · MongoDB · Tailwind CSS · Framer Motion
 
-- Productivity
-- Automation
-- Smart workflows
-- Personal intelligence systems
+**Core Systems**
 
+- Custom music playback engine
+- Eight distinct audio experiences
+- Synchronized lyrics with interactive seeking
+- Digital audio processing
+- User authentication and session management
+- Personalized music libraries
+- Playlist management
+- Listening history
+- Music catalogue management
+- REST API architecture
+- Database collections and indexes
+- API security and rate limiting
+- Client-side navigation
+- Cloud deployment
 
-Coming Soon 🚀
-
-
----
-
-# 🧠 Skills & Technologies
-
-
-<div align="center">
-
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,nodejs,express,mongodb,tailwind,git,github,vscode">
-
-
-</div>
-
-
----
-
-# 📌 Featured Projects
-
-
-<table>
-
-<tr>
-
-<td width="50%">
-
-
-## 🌙 MoonWave
-
-
-🎵 Next-generation music streaming platform.
-
-
-Tech:
-
-
-Next.js • TypeScript • Tailwind CSS
-
-
-</td>
-
-
-<td width="50%">
-
-
-## 🖥️ DEV-ORA
-
-
-💻 Developer social platform.
-
-
-Tech:
-
-
-HTML • CSS • JavaScript • Tailwind CSS
-
-
-</td>
-
-
-</tr>
-
-
-</table>
-
+[View Repository](https://github.com/tushar3221/MoonWave)
 
 ---
 
-# 📊 GitHub Analytics
+### 02. DEV-ORA
 
+A developer-focused social media frontend designed around community interaction, knowledge sharing and project discovery.
+
+**Technology Stack**
+
+HTML5 · CSS3 · JavaScript · Tailwind CSS
+
+**Project Focus**
+
+- Developer community interface
+- Social media layout
+- Frontend component design
+- User interface development
+
+[View Repository](https://github.com/tushar3221/DEV-ORA)
+
+---
+
+## Additional Projects
+
+| Project | Technology | Focus |
+| --- | --- | --- |
+| Advanced Projects | Python | Programming practice |
+| Python Project Collection | Python | Programming fundamentals |
+| Spotify Clone | Web Development | Music interface development |
+| Spotify | Web Development | Frontend practice |
+| Business Name | JavaScript | Programming practice |
+| Faulty Calculator | JavaScript | Logical operations |
+| Factorial | JavaScript | Mathematical logic |
+| Random Colour | JavaScript | Frontend interactivity |
+| Clean the Cutter | Development Practice | Programming exercises |
+| Hello | Development Practice | Programming fundamentals |
+
+Additional projects are being reviewed and organized for publication.
+
+---
+
+## Future Concepts
+
+### Friday AI
+
+A personal AI assistant concept exploring productivity, automation and intelligent workflows.
+
+Status: Concept stage.
+
+---
+
+## Development Journey
+
+- Programming fundamentals
+- Frontend engineering
+- Component-based architecture
+- Full-stack application development
+- Backend engineering
+- Database management
+- Application security
+- Production deployment
+
+Currently strengthening my knowledge of data structures, algorithms, system design and software engineering practices.
+
+---
+
+## Education
+
+**Bachelor of Computer Applications (BCA)**
+
+Lloyd Institute of Engineering and Technology
+
+2023–2026 | Degree completion pending
+
+---
+
+## GitHub Activity
 
 <div align="center">
 
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=moongupta&theme=github_dark" width="90%">
-
-
-<br><br>
-
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=moongupta&theme=github-dark-blue">
-
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tushar3221&theme=github_dark" width="100%" alt="GitHub contribution summary">
 
 </div>
 
+---
+
+## Contact
+
+- Email: [tushargupta3221@gmail.com](mailto:tushargupta3221@gmail.com)
+- GitHub: [tushar3221](https://github.com/tushar3221)
+- Location: New Delhi, India
 
 ---
 
-# 🌱 My Journey
-
-
-Currently focused on:
-
-
-- Advanced Next.js Architecture
-- Backend Engineering
-- System Design
-- Artificial Intelligence
-- Cloud Deployment
-- Building Scalable Products
-
-
----
-
-# 🌌 My Vision
-
-
-I don't want to only write code.
-
-
-I want to build products that solve problems and create impact.
-
-
-Every project is a step toward creating meaningful technology.
-
-
----
-
-# 🧬 Developer Identity
-
-
-```javascript
-const Moon = {
-
-role: "Full Stack Developer",
-
-building: [
-"MoonWave",
-"DEV-ORA",
-"Friday AI"
-],
-
-skills: [
-"Frontend Engineering",
-"Backend Systems",
-"AI",
-"Product Development"
-],
-
-mission:
-"Create technology with purpose"
-
-};
-```
-
-
----
-
-# 🌎 Connect With Me
-
-
-<div align="center">
-
-
-<a href="https://github.com/moongupta">
-
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
-
-</a>
-
-
-<a href="#">
-
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-
-</a>
-
-
-</div>
-
-
----
-
-
-<div align="center">
-
-
-⭐ Always learning.
-
-
-🚀 Always building.
-
-
-🌙 Creating the future one project at a time.
-
-
-</div>
+> Build with purpose. Learn continuously. Create with responsibility.
