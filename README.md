@@ -1,21 +1,21 @@
 
 # Tushar Gupta
 
-### Full Stack Developer | Product Development | Software Engineering
+### Full Stack Developer | Software Engineering | Product Development
 
 New Delhi, India
 
-Building reliable, intuitive and meaningful digital products through software engineering and creative thinking.
+Building reliable, responsive and scalable web applications through software engineering, modern technologies and practical problem-solving.
 
 ---
 
 ## About Me
 
-I am a full-stack developer with a background in Computer Applications and hands-on experience in frontend development, backend engineering, database architecture and application security.
+I am a full-stack developer with a background in Computer Applications and hands-on experience in frontend engineering, backend development, database architecture, application security and cloud deployment.
 
-My approach to development combines technical understanding, thoughtful design and practical problem-solving.
+My experience includes developing complete web applications, designing REST APIs, implementing authentication systems, managing databases, integrating cloud infrastructure and troubleshooting production environments.
 
-I am currently seeking opportunities in software development where I can contribute, learn and grow as an engineer.
+I am currently seeking opportunities as a Full Stack Developer, Frontend Developer or Junior Software Engineer.
 
 ---
 
@@ -27,69 +27,123 @@ I am currently seeking opportunities in software development where I can contrib
 
 HTML5 · CSS3 · JavaScript · TypeScript · Python
 
-### Frontend Development
+### Frontend Engineering
 
 ![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind)
 
-React.js · Next.js · Tailwind CSS · Framer Motion
+- React.js and Next.js
+- Tailwind CSS and Framer Motion
+- Component-based architecture
+- Responsive web development
+- Client-side navigation
+- State management
+- Interactive user interfaces
 
-### Backend & Database
+### Backend Engineering
 
 ![Backend](https://skillicons.dev/icons?i=nodejs,mongodb)
 
-Node.js · REST APIs · MongoDB · Database Indexing
-
-### Development Tools
-
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,npm,vercel,postman)
-
-Git · GitHub · VS Code · npm · Vercel · Postman
-
-### Additional Competencies
-
+- Node.js
+- REST API development
+- Server-side application logic
 - Authentication and authorization
 - JWT and password hashing
 - Database-backed session management
 - API rate limiting
-- Application architecture
-- Web Audio API
-- Responsive interface development
-- Technical documentation
+- Request validation and error handling
+
+### Database Engineering
+
+- MongoDB and MongoDB Atlas
+- Database schema design
+- Collections and indexes
+- CRUD operations
+- Database migration
+- Database backup and restoration
+- MongoDB Compass
+- Database access control
+
+### Cloud Infrastructure & Deployment
+
+![Cloud](https://skillicons.dev/icons?i=vercel,github,git)
+
+- Vercel cloud deployment
+- MongoDB Atlas cloud database
+- Vercel Blob object storage
+- Environment variable management
+- GitHub-based CI/CD
+- Cloud media delivery
+- HTTP byte-range streaming
+- CORS and Content Security Policy
+- Production debugging
+- Build and runtime log analysis
+
+### Development Tools
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,npm,postman)
+
+Git · GitHub · VS Code · npm · Postman · FFmpeg · Vercel CLI · MongoDB Compass
 
 ---
 
 ## Featured Projects
 
-### 01. MoonWave — Beyond Sound
+### 01. MoonWave — Full Stack Audio Streaming Platform
 
-A full-stack music platform combining software engineering, digital audio technology and immersive user experiences.
+A full-stack web application featuring a custom audio streaming engine, interactive interfaces, secure backend services and cloud infrastructure.
 
 **Technology Stack**
 
-Next.js · React · TypeScript · Node.js · MongoDB · Tailwind CSS · Framer Motion
+Next.js · React · TypeScript · Node.js · MongoDB · Tailwind CSS · Framer Motion · Web Audio API · Vercel
 
-**Core Systems**
+**Frontend Architecture**
 
-- Custom music playback engine
-- Eight distinct audio experiences
+- Responsive and component-based user interfaces
+- Custom client-side navigation architecture
+- Persistent audio playback across application views
+- Global player state management
+- Interactive audio visualization
 - Synchronized lyrics with interactive seeking
-- Digital audio processing
-- User authentication and session management
-- Personalized music libraries
-- Playlist management
-- Listening history
-- Music catalogue management
-- REST API architecture
-- Database collections and indexes
-- API security and rate limiting
-- Client-side navigation
-- Cloud deployment
 
-[View Repository](https://github.com/tushar3221/MoonWave)
+**Backend Architecture**
+
+- REST API architecture
+- User registration and authentication
+- JWT-based authentication
+- Database-backed session management
+- Password hashing
+- API rate limiting
+- Personalized user libraries
+- Playlist and listening history management
+- Catalogue management
+
+**Database & Cloud Infrastructure**
+
+- MongoDB Atlas cloud database integration
+- 11 application database collections
+- 30 database indexes initialized during migration
+- Selective database migration using mongodump and mongorestore
+- Vercel Blob cloud media storage
+- Cross-origin audio delivery
+- HTTP byte-range streaming
+- Environment-based application configuration
+
+**Engineering & Deployment**
+
+- Custom audio engine using the Web Audio API
+- Real-time digital audio processing
+- Git-based version control
+- Automated deployment through GitHub and Vercel
+- ESLint and TypeScript validation
+- Production API verification
+- Build and runtime debugging
+- Local and production playback testing
+
+[View Source Code](https://github.com/tushar3221/MoonWave)
 
 ---
 
-### 02. DEV-ORA
+### 02. DEV-ORA — Developer Community Interface
 
 A developer-focused social media frontend designed around community interaction, knowledge sharing and project discovery.
 
@@ -97,58 +151,51 @@ A developer-focused social media frontend designed around community interaction,
 
 HTML5 · CSS3 · JavaScript · Tailwind CSS
 
-**Project Focus**
+**Core Features**
 
 - Developer community interface
-- Social media layout
+- Social media dashboard layout
 - Frontend component design
-- User interface development
+- Responsive interface development
+- Interactive user interface elements
 
-[View Repository](https://github.com/tushar3221/DEV-ORA)
+[View Source Code](https://github.com/tushar3221/DEV-ORA)
 
 ---
 
-## Additional Projects
+## Additional Development Projects
 
 | Project | Technology | Focus |
 | --- | --- | --- |
-| Advanced Projects | Python | Programming practice |
+| Advanced Projects | Python | Programming and problem-solving |
 | Python Project Collection | Python | Programming fundamentals |
-| Spotify Clone | Web Development | Music interface development |
-| Spotify | Web Development | Frontend practice |
-| Business Name | JavaScript | Programming practice |
-| Faulty Calculator | JavaScript | Logical operations |
-| Factorial | JavaScript | Mathematical logic |
-| Random Colour | JavaScript | Frontend interactivity |
+| Spotify Clone | Web Development | Audio streaming interface |
+| Spotify | Web Development | Frontend development |
+| Business Name | JavaScript | Programming logic |
+| Faulty Calculator | JavaScript | Conditional logic |
+| Factorial | JavaScript | Mathematical algorithms |
+| Random Colour | JavaScript | DOM manipulation |
 | Clean the Cutter | Development Practice | Programming exercises |
 | Hello | Development Practice | Programming fundamentals |
 
-Additional projects are being reviewed and organized for publication.
+Additional repositories are currently being reviewed and organized for publication.
 
 ---
 
-## Future Concepts
+## Software Engineering Practices
 
-### Friday AI
+- Component-based application architecture
+- Separation of concerns
+- Reusable and maintainable code
+- Secure environment configuration
+- Database access control
+- Version control and project backups
+- API testing and debugging
+- Production deployment workflows
+- Technical documentation
+- Continuous learning and improvement
 
-A personal AI assistant concept exploring productivity, automation and intelligent workflows.
-
-Status: Concept stage.
-
----
-
-## Development Journey
-
-- Programming fundamentals
-- Frontend engineering
-- Component-based architecture
-- Full-stack application development
-- Backend engineering
-- Database management
-- Application security
-- Production deployment
-
-Currently strengthening my knowledge of data structures, algorithms, system design and software engineering practices.
+Currently strengthening my knowledge of data structures, algorithms, system design and software engineering principles.
 
 ---
 
@@ -180,4 +227,4 @@ Lloyd Institute of Engineering and Technology
 
 ---
 
-> Build with purpose. Learn continuously. Create with responsibility.
+> Build with purpose. Engineer with responsibility. Learn continuously.
